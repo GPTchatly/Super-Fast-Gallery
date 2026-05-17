@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "galleryId": "demo",
+  "title": "Demo Gallery",
+  "generatedAt": "2026-05-17T20:14:41.008Z",
+  "buildId": "be0ae75f7158",
+  "imageCount": 29,
+  "defaultSort": "filename-asc",
+  "atlas": {
+    "format": "avif",
+    "basePath": "gallery/",
+    "levels": [
+      {
+        "id": "h50",
+        "thumbnailHeight": 50,
+        "filePattern": "sprite-h50-{atlasIndex}.avif",
+        "atlasCount": 1,
+        "atlasWidth": 2048,
+        "atlasHeight": 2048
+      },
+      {
+        "id": "h100",
+        "thumbnailHeight": 100,
+        "filePattern": "sprite-h100-{atlasIndex}.avif",
+        "atlasCount": 1,
+        "atlasWidth": 2048,
+        "atlasHeight": 2048
+      },
+      {
+        "id": "h200",
+        "thumbnailHeight": 200,
+        "filePattern": "sprite-h200-{atlasIndex}.avif",
+        "atlasCount": 1,
+        "atlasWidth": 2048,
+        "atlasHeight": 2048
+      },
+      {
+        "id": "h400",
+        "thumbnailHeight": 400,
+        "filePattern": "sprite-h400-{atlasIndex}.avif",
+        "atlasCount": 2,
+        "atlasWidth": 2048,
+        "atlasHeight": 2048
+      }
+    ]
+  },
+  "binaryMaps": {
+    "imageMap": "_imagemap.bin",
+    "imageMapEncoding": "little-endian uint32/uint16 (see shared/types.ts)"
+  },
+  "fullImage": {
+    "pathPattern": "images/{imageId}.jpg"
+  },
+  "originals": {
+    "basePath": "originals/",
+    "pathPattern": "{imageId}.{ext}",
+    "metadata": "_originals.bin"
+  },
+  "ui": {
+    "minThumbHeight": 50,
+    "maxThumbHeight": 800,
+    "defaultThumbHeight": 150,
+    "spacing": 4
+  }
+}
