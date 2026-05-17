@@ -1,6 +1,6 @@
 # Super fast gallery
 
-##  **[Live demo →](https://super-fast-gallery.gptchatly.com/galleries/demo/)**   
+##  **[Live gallery demo →](https://super-fast-gallery.gptchatly.com/galleries/demo/) https://super-fast-gallery.gptchatly.com/galleries/demo**   
 
 A static-site photo gallery for very large image collections. The build
 pipeline turns a folder of photos into a self-contained static deploy that
