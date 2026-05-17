@@ -1,0 +1,38 @@
+{
+  "framework": null,
+  "outputDirectory": "public",
+  "buildCommand": "npm run build:galleries",
+  "installCommand": "npm install",
+  "headers": [
+    {
+      "source": "/galleries/(.*)/originals/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable, s-maxage=31536000" }
+      ]
+    },
+    {
+      "source": "/galleries/(.*)/images/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable, s-maxage=31536000" }
+      ]
+    },
+    {
+      "source": "/galleries/(.*)/gallery/sprite-(.*).avif",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    },
+    {
+      "source": "/galleries/(.*)/gallery/_(imagemap|originals).bin",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    },
+    {
+      "source": "/galleries/(.*)/gallery/_sprite.json",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=60, must-revalidate" }
+      ]
+    }
+  ]
+}

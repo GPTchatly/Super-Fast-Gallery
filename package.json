@@ -1,0 +1,29 @@
+{
+  "name": "gallery",
+  "version": "0.1.0",
+  "description": "Static-gallery compiler + WebGL virtualized sprite renderer",
+  "type": "module",
+  "scripts": {
+    "build": "node --experimental-strip-types src/builder/build.ts",
+    "dev": "node --experimental-strip-types src/server/server.ts",
+    "build:watch": "node --watch --experimental-strip-types src/builder/build.ts",
+    "seed": "node --experimental-strip-types scripts/seed.ts",
+    "seed:large": "node --experimental-strip-types scripts/seed.ts --count 500",
+    "build:galleries": "echo 'Galleries are pre-built locally — nothing to do on Vercel'"
+  },
+  "dependencies": {
+    "chokidar": "^3.6.0",
+    "exif-reader": "^2.0.1",
+    "express": "^4.21.2",
+    "fast-glob": "^3.3.3",
+    "p-limit": "^6.2.0",
+    "sharp": "^0.33.5"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^22.15.17"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
